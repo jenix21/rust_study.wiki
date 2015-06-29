@@ -1,5 +1,5 @@
 ### rust 문서 한글화
-https://www.penflip.com/sarojaba/rust-doc-korean
+[rust-doc-korean](https://www.penflip.com/sarojaba/rust-doc-korean)
 
 ### Cargo
 
