@@ -1,1 +1,62 @@
-Welcome to the rust_study wiki!
+### Cargo
+
+빌드 옵션
+```
+// toml 파일에 [[examples]] 정의중에 name 이 'msgsend' 빌드
+cargo build --examples msgsend 
+cargo build --no-bins
+cargo build --only-libs
+```
+
+[cargo build script](http://doc.crates.io/build-script.html)
+
+### Aid
+자동 설치 스크립트 - [rustup](https://github.com/rust-lang/rustup)
+
+러스트 REPL - [rusti](https://github.com/murarth/rusti)
+* nightly 빌드로 계속 테스트 되고 있음.
+* `rustup.sh --channel=nightly --date=2015-06-10` 날짜를 지정해서 nightly 로 업그레이드.
+  * date 를 지정하지 않으면 몇일전 빌드를 받음.
+
+
+### Quick
+
+[Rust Book](http://doc.rust-lang.org/book/) - [슬라이드 정리](https://docs.google.com/presentation/d/1T9FKCCYu9GWHdxbhR77h2D9hW6CoW-Hc5KAPqHjV6FQ/edit#slide=id.g536794bd9_02)
+
+[RustByExample](http://rustbyexample.com/)
+
+### Servo
+
+[Revamped Parallel Layout in Servo](http://pcwalton.github.io/)
+
+[Parallel page rendering with Mozilla Servo](https://lwn.net/Articles/647969/)
+
+### Lib
+
+[rust zmq](https://github.com/erickt/rust-zmq)
+
+### Good To Read
+
+[Rust Intro](http://pnkfelix.github.io/cyot/tutorial/slides/whistler_rust_intro.html#/) **
+
+[Rust Tutorial](http://aml3.github.io/RustTutorial/) **
+
+[Class 9: Pointers in Rust](http://rust-class.org/class-9-pointers-in-rust.html) *
+
+[Learn X in Y minutes](http://learnxinyminutes.com/docs/rust/) *
+
+[Rust for Rubyists](http://www.rustforrubyists.com/book/index.html) *
+
+[Iterator Blocks for Rust - Feature Survey](https://michaelwoerister.github.io/2013/08/10/iterator-blocks-features.html) *
+
+[A Journey into Iterators](http://hoverbear.org/2015/05/02/a-journey-into-iterators/) *
+
+[Rust Iterator Cheat Sheet](https://danielkeep.github.io/itercheat_baked.html) *
+
+[Rust for Python Programmers](http://lucumr.pocoo.org/2015/5/27/rust-for-pythonistas/)
+
+[Effectively Using Iterators In Rust](http://hermanradtke.com/2015/06/22/effectively-using-iterators-in-rust.html)
+
+[24 days](https://siciarz.net/24-days-rust-cargo-and-cratesio/)
+
+[jupyter multiple pythons](http://blog.nacyot.com/articles/2015-05-08-jupyter-multiple-pythons/)
