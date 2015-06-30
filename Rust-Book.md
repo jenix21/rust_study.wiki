@@ -41,6 +41,113 @@ fn main() {
 }
 ```
 
+# Testing
+cargo 로 프로젝트를 생성하면 기본적으로, 테스트 코드가 포함된다.
+
+`cargo test` 명령어로 테스트가 실행되고, 이 명령어는 테스트 성공 실패에 따라 0이나 그외에 값을 리턴한다.
+```rurst
+#[test]
+#[should_panic] // panic! 이 발생해야 하는 경우.
+fn it_works_assert() {
+    // assert 매크로는 false 일 경우 panic!을 호출한다.
+    assert!(false);
+}
+
+#[test]
+// 특정 panic! 호출만 체크하기 위해, 문자열로 비교할 수도 있다.
+#[should_panic(expected = "assertion failed")]
+fn it_works_eq() {
+    assert_eq!("hello", "world");
+}
+
+pub fn add_two(a: i32) -> i32 {
+    a + 2
+}
+
+#[test]
+fn it_works_test() {
+    assert_eq!(4, add_two(2));
+}
+```
+
+### cfg 속성
+cfg 속성을 사용해서, tests 모듈을 선언한다.
+* 테스트들을 하나로 묶음
+* 크레이트와 구분해서 분리할 수 있도록 함
+* 테스트 할때만 테스트 코드를 컴파일 함
+* 단위 테스트 용도
+```rust
+pub fn add_two(a: i32) -> i32 {
+    a + 2
+}
+
+#[cfg(test)]
+mod tests {
+    // 상위 스코프의 함수를 가져오기 위해 `use super::`를 사용함.
+    // `use super::*;` 이렇게 해도됨.
+    use super::add_two;
+
+    #[test]
+    fn it_works() {
+        assert_eq!(4, add_two(2));
+    }
+}
+```
+
+### `tests` 디렉토리
+통합 테스트 용도
+
+tests 디렉토리를 만들고 tests/lib.rs 파일을 생성한다.
+```rust
+// tests 디렉토리는 다른 crate 이므로, 테스트할 라이브러리를 불러온다.
+extern crate adder;
+
+#[test]
+fn it_works() {
+    assert_eq!(4, adder::add_two(2));
+}
+```
+라이브러리 안에서 별도의 테스트 모듈을 만들필요는 없음. -> 테스트 라이브러리 사용.
+
+### 문서 테스트
+문서에서 자동으로 실행되는 예제 지원.
+* `//!` 모듈 레벨 문서, `///` 함수 레벨 문서
+* 주석안에서 마크다운 지원
+  * 역따옴표 3개는 코드를 의미
+* `# Examples` 아래에 예제코드를 붙이는 것이 관습.
+```rust
+//! The `adder` crate provides functions that add numbers to other numbers.
+//!
+//! # Examples
+//!
+//! ```
+//! assert_eq!(4, adder::add_two(2));
+//! ```
+
+/// This function adds two to its argument.
+///
+/// # Examples
+///
+/// ```
+/// use adder::add_two;
+///
+/// assert_eq!(4, add_two(2));
+/// ```
+pub fn add_two(a: i32) -> i32 {
+    a + 2
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn it_works() {
+        assert_eq!(4, add_two(2));
+    }
+}
+```
+
 # Iterators
 ```rust
 for x in 0..10 {
