@@ -821,6 +821,99 @@ y = &x;
 println!("{}", y);
 ```
 
+# [Lifetimes](http://doc.rust-lang.org/stable/book/lifetimes.html)
+
+내가 소유하고 있는 리소스에 대한 레퍼런스를 빌려주고 해제 -> 빌려간 사람이 사용 -> dangling pointer!!
+
+lifetime 개념 -> 레퍼런스가 유효한 스코프를 기술한다.
+
+레퍼런스를 인자로 받을 때, 레퍼런스의 lifetime 에 대해 implicit, explicit 할 수 있다.
+```rust
+// implicit
+fn foo(x: &i32) {
+}
+// explicit
+fn bar<'a>(x: &'a i32) {
+}
+```
+
+`'a` 는 `lifetime a` 라고 함.
+
+모든 레퍼런스는 연관된 lifetime 이 있으나, 보통은 생략함.
+
+```rust
+// lifetime 선언
+// bar 는 'a 라는 하나의 lifetime 을 갖음.
+fn bar<'a>(...)
+// 레퍼런스 파라미터가 두 개인 경우
+fn bar<'a, 'b>(...)
+
+// 파라미터 리스트에서 사용
+...(x: &'a i32)
+// mutable 사용시.
+...(x: &'a mut i32)
+```
+
+struct 에서도 사용함.
+```rust
+struct Foo<'a> { // lifetime 선언
+    x: &'a i32,  // 사용
+}
+
+fn main() {
+    let y = &5; // this is the same as `let _y = 5; let y = &_y;`
+    let f = Foo { x: y };
+    println!("{}", f.x);
+}
+```
+왜 필요할까? 
+* struct 레퍼런스 lifetime > i32 레퍼런스 lifetime
+* struct 에 선언된 lifetime 이 파리미터에 적용되면, struct 의 lifetime 이 파라미터의 lifetime 을 따른다는 의미.
+
+파라미터 레퍼런스가 invalid 하면 struct 레퍼런스도 invalid!?
+
+### Thinking in scopes
+```rust
+fn main() {
+    let y = &5;     // -+ y goes into scope
+                    //  |
+    // stuff        //  |
+                    //  |
+}                   // -+ y goes out of scope
+```
+Foo 가 있는 경우.
+```rust
+struct Foo<'a> {
+    x: &'a i32,
+}
+// f 는 y 스코프 안에 있기 때문에, 잘 동작한다.
+fn main() {
+    let y = &5;           // -+ y goes into scope
+    let f = Foo { x: y }; // -+ f goes into scope
+    // stuff              //  |
+                          //  |
+}                         // -+ f and y go out of scope     
+```
+
+```rust
+struct Foo<'a> {
+    x: &'a i32,
+}
+// y, f 의 스코프가 x 보다 짧다.
+fn main() {
+    let x;                    // -+ x goes into scope
+                              //  |
+    {                         //  |
+        let y = &5;           // ---+ y goes into scope
+        let f = Foo { x: y }; // ---+ f goes into scope
+        x = &f.x;             //  | | error here
+    }                         // ---+ f and y go out of scope
+                              //  |
+    println!("{}", x);        //  |
+}                             // -+ x goes out of scope
+```
+Named lifetime 은 스코프에 이름을 주는 것이다.
+
 
 
 ***
