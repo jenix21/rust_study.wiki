@@ -13,7 +13,7 @@ cargo build --only-libs
 
 [cargo build script](http://doc.crates.io/build-script.html)
 
-### Aid
+### Tools
 자동 설치 스크립트 - [rustup](https://github.com/rust-lang/rustup)
 
 러스트 REPL - [rusti](https://github.com/murarth/rusti)
