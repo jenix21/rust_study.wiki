@@ -40,7 +40,9 @@ cargo build --only-libs
 
 ### Good To Read
 
-[Rust Intro](http://pnkfelix.github.io/cyot/tutorial/slides/whistler_rust_intro.html#/) **
+[Rust Intro](http://pnkfelix.github.io/cyot/tutorial/slides/whistler_rust_intro.html#/), slide **
+
+[Rust: A Type System You Didn't Know You Wanted](http://pnkfelix.github.io/curry-on2015.html?utm_content=buffer36c14&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer#/), slide **
 
 [Rust Tutorial](http://aml3.github.io/RustTutorial/) **
 
