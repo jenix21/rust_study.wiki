@@ -40,9 +40,9 @@ cargo build --only-libs
 
 ### Good To Read
 
-[Rust Intro](http://pnkfelix.github.io/cyot/tutorial/slides/whistler_rust_intro.html#/), slide **
+[Rust Intro](http://pnkfelix.github.io/cyot/tutorial/slides/whistler_rust_intro.html#/)^s **
 
-[Rust: A Type System You Didn't Know You Wanted](http://pnkfelix.github.io/curry-on2015.html?utm_content=buffer36c14&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer#/), slide **
+[Rust: A Type System You Didn't Know You Wanted](http://pnkfelix.github.io/curry-on2015.html?utm_content=buffer36c14&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer#/)^s **
 
 [Rust Tutorial](http://aml3.github.io/RustTutorial/) **
 
@@ -70,6 +70,6 @@ cargo build --only-libs
 
 [Establishing the Rust-Python FFI](http://wafflespeanut.github.io/blog/2015/07/08/a-pythonist-getting-rusty-these-days-dot-dot-dot-part-2/)
 
-[Calling Rust from other languages](https://speakerdeck.com/zsiciarz/calling-rust-from-other-languages), slide
+[Calling Rust from other languages](https://speakerdeck.com/zsiciarz/calling-rust-from-other-languages)^s
 
 [Exploiting Ousterhout’s Dichotomy for fast longitude, latitude to BNG conversion, using Rust, threads, and Python FFI.](http://sensitivecities.com/rust-python-ffi-bng-EN.html)
