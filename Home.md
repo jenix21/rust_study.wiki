@@ -65,3 +65,11 @@ cargo build --only-libs
 [24 days](https://siciarz.net/24-days-rust-cargo-and-cratesio/)
 
 [jupyter multiple pythons](http://blog.nacyot.com/articles/2015-05-08-jupyter-multiple-pythons/)
+
+#### FFI
+
+[Establishing the Rust-Python FFI](http://wafflespeanut.github.io/blog/2015/07/08/a-pythonist-getting-rusty-these-days-dot-dot-dot-part-2/)
+
+[Calling Rust from other languages](https://speakerdeck.com/zsiciarz/calling-rust-from-other-languages), slide
+
+[Exploiting Ousterhout’s Dichotomy for fast longitude, latitude to BNG conversion, using Rust, threads, and Python FFI.](http://sensitivecities.com/rust-python-ffi-bng-EN.html)
