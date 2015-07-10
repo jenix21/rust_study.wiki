@@ -48,7 +48,7 @@ cargo build --only-libs
 
 [Rust Tutorial](http://aml3.github.io/RustTutorial/) **
 
-[Error Handling in Rust](http://blog.burntsushi.net/rust-error-handling/)
+[Error Handling in Rust](http://blog.burntsushi.net/rust-error-handling/) **
 
 [Class 9: Pointers in Rust](http://rust-class.org/class-9-pointers-in-rust.html) *
 
