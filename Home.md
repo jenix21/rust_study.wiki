@@ -1,8 +1,6 @@
 ### rust 문서 한글화
 [rust-doc-korean](https://www.penflip.com/sarojaba/rust-doc-korean)
 
-[rustbook](https://doc.rust-lang.org/book/)
-
 ### Cargo
 
 빌드 옵션
