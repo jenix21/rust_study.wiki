@@ -44,6 +44,14 @@ cargo build --only-libs
 
 [Rust: A Type System You Didn't Know You Wanted](http://pnkfelix.github.io/curry-on2015.html?utm_content=buffer36c14&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer#/)^s **
 
+[Peeking inside Trait Objects](http://huonw.github.io/blog/2015/01/peeking-inside-trait-objects/)
+
+[24 days of Rust - itertools](http://siciarz.net/24-days-of-rust-itertools/)
+
+[IJSON IN RUST: OBJECT BUILDER](http://softwaremaniacs.org/blog/2015/07/09/ijson-in-rust-builder/)
+
+[A Pythonist getting Rusty these days... (Part 1)](http://wafflespeanut.github.io/blog/2015/07/05/a-pythonist-getting-rusty-these-days-dot/)
+
 [Rust Tutorial](http://aml3.github.io/RustTutorial/) **
 
 [Error Handling in Rust](http://blog.burntsushi.net/rust-error-handling/) **
