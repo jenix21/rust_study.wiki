@@ -38,6 +38,10 @@ cargo build --only-libs
 
 [rust zmq](https://github.com/erickt/rust-zmq)
 
+### Tools
+
+[kcov](https://users.rust-lang.org/t/tutorial-how-to-collect-test-coverages-for-rust-project/650)
+
 ### Good To Read
 
 [Rust Intro](http://pnkfelix.github.io/cyot/tutorial/slides/whistler_rust_intro.html#/)^s **
