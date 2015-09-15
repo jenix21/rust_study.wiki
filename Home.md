@@ -44,6 +44,8 @@ cargo build --only-libs
 
 ### Good To Read
 
+[Asynchronous IO in Rust](https://medium.com/@paulcolomiets/asynchronous-io-in-rust-36b623e7b965)
+
 [Rust Intro](http://pnkfelix.github.io/cyot/tutorial/slides/whistler_rust_intro.html#/)^s **
 
 [Rust: A Type System You Didn't Know You Wanted](http://pnkfelix.github.io/curry-on2015.html?utm_content=buffer36c14&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer#/)^s **
