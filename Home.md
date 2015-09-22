@@ -52,7 +52,7 @@ cargo build --only-libs
 
 [Peeking inside Trait Objects](http://huonw.github.io/blog/2015/01/peeking-inside-trait-objects/)
 
-[24 days of Rust - itertools](http://siciarz.net/24-days-of-rust-itertools/)
+[24 days of Rust - itertools](https://zsiciarz.github.io/24daysofrust/book/day7.html)
 
 [IJSON IN RUST: OBJECT BUILDER](http://softwaremaniacs.org/blog/2015/07/09/ijson-in-rust-builder/)
 
