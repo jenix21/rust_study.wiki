@@ -78,8 +78,6 @@ cargo build --only-libs
 
 [Effectively Using Iterators In Rust](http://hermanradtke.com/2015/06/22/effectively-using-iterators-in-rust.html)
 
-[24 days](https://siciarz.net/24-days-rust-cargo-and-cratesio/)
-
 [jupyter multiple pythons](http://blog.nacyot.com/articles/2015-05-08-jupyter-multiple-pythons/)
 
 #### FFI
