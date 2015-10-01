@@ -1,3 +1,4 @@
+[trait object 질문, irc botbot](https://botbot.me/mozilla/rust/2015-07-17/?page=6)
 
 [Journey to the Stack, Part I](http://duartes.org/gustavo/blog/post/journey-to-the-stack/)
 
