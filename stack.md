@@ -1,4 +1,4 @@
-[trait object 질문, irc botbot](https://botbot.me/mozilla/rust/2015-07-17/?page=6)
+[trait object 질문](https://botbot.me/mozilla/rust/2015-07-17/?page=6), irc botbot 1:00PM
 
 [Journey to the Stack, Part I](http://duartes.org/gustavo/blog/post/journey-to-the-stack/)
 
