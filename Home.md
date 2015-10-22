@@ -48,6 +48,8 @@ cargo build --only-libs
 
 [Asynchronous IO in Rust](https://medium.com/@paulcolomiets/asynchronous-io-in-rust-36b623e7b965)
 
+[Practical differences between Rust closures and functions](http://ricardomartins.cc/2015/10/12/practical_differences_between_rust_closures_and_functions/)
+
 [Rust Intro](http://pnkfelix.github.io/cyot/tutorial/slides/whistler_rust_intro.html#/)^s **
 
 [Rust: A Type System You Didn't Know You Wanted](http://pnkfelix.github.io/curry-on2015.html?utm_content=buffer36c14&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer#/)^s **
