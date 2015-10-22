@@ -44,6 +44,8 @@ cargo build --only-libs
 
 ### Good To Read
 
+[The Little Book of Rust Macros](https://danielkeep.github.io/tlborm/book/index.html) **
+
 [Asynchronous IO in Rust](https://medium.com/@paulcolomiets/asynchronous-io-in-rust-36b623e7b965)
 
 [Rust Intro](http://pnkfelix.github.io/cyot/tutorial/slides/whistler_rust_intro.html#/)^s **
