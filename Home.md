@@ -42,7 +42,13 @@ cargo build --only-libs
 
 [kcov](https://users.rust-lang.org/t/tutorial-how-to-collect-test-coverages-for-rust-project/650)
 
-### Good To Read
+### Code
+
+[Embedded scripting in Rust](http://www.jonathanturner.org/2016/03/embedded-scripting-in-rust.html)
+
+[jupyter-rs](https://github.com/pwoolcoc/jupyter-rs)
+
+### Read
 
 [The Little Book of Rust Macros](https://danielkeep.github.io/tlborm/book/index.html) **
 
