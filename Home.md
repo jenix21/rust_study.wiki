@@ -21,34 +21,15 @@ cargo build --only-libs
 * `rustup.sh --channel=nightly --date=2015-06-10` 날짜를 지정해서 nightly 로 업그레이드.
   * date 를 지정하지 않으면 몇일전 빌드를 받음.
 
-
 ### Quick
 
 [Rust Book](http://doc.rust-lang.org/book/) - [슬라이드 정리](https://docs.google.com/presentation/d/1T9FKCCYu9GWHdxbhR77h2D9hW6CoW-Hc5KAPqHjV6FQ/edit#slide=id.g536794bd9_02)
 
 [RustByExample](http://rustbyexample.com/)
 
-### Servo
-
-[Revamped Parallel Layout in Servo](http://pcwalton.github.io/)
-
-[Parallel page rendering with Mozilla Servo](https://lwn.net/Articles/647969/)
-
-### Lib
-
-[rust zmq](https://github.com/erickt/rust-zmq)
-
-### Tools
-
-[kcov](https://users.rust-lang.org/t/tutorial-how-to-collect-test-coverages-for-rust-project/650)
-
-### Code
-
-[Embedded scripting in Rust](http://www.jonathanturner.org/2016/03/embedded-scripting-in-rust.html)
-
-[jupyter-rs](https://github.com/pwoolcoc/jupyter-rs)
-
 ### Read
+
+[Learn You a Rust for Great Good!](http://pro.theta.eu.org/2016/03/12/learn-you-a-rust-for-great-good.html)
 
 [The Little Book of Rust Macros](https://danielkeep.github.io/tlborm/book/index.html) **
 
@@ -99,3 +80,23 @@ cargo build --only-libs
 [Calling Rust from other languages](https://speakerdeck.com/zsiciarz/calling-rust-from-other-languages)^s
 
 [Exploiting Ousterhout’s Dichotomy for fast longitude, latitude to BNG conversion, using Rust, threads, and Python FFI.](http://sensitivecities.com/rust-python-ffi-bng-EN.html)
+
+### Servo
+
+[Revamped Parallel Layout in Servo](http://pcwalton.github.io/)
+
+[Parallel page rendering with Mozilla Servo](https://lwn.net/Articles/647969/)
+
+### Lib
+
+[rust zmq](https://github.com/erickt/rust-zmq)
+
+### Tools
+
+[kcov](https://users.rust-lang.org/t/tutorial-how-to-collect-test-coverages-for-rust-project/650)
+
+### Code
+
+[Embedded scripting in Rust](http://www.jonathanturner.org/2016/03/embedded-scripting-in-rust.html)
+
+[jupyter-rs](https://github.com/pwoolcoc/jupyter-rs)
