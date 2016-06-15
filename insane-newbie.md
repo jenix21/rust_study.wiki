@@ -5,6 +5,7 @@
 * enum [rustbyexample](http://rustbyexample.com/custom_types/enum.html)
   * enum 안에 struct 를 넣음.
 
+* [24 days](http://zsiciarz.github.io/24daysofrust/)
 * [Rust's Built-in Traits, the When, How & Why](https://llogiq.github.io/2015/07/30/traits.html)
 * [Rust ownership, the hard way](https://chrismorgan.info/blog/rust-ownership-the-hard-way.html)
 * [Reading Rust Function Signatures](https://hoverbear.org/2015/07/10/reading-rust-function-signatures/)
@@ -12,6 +13,7 @@
 * [What one must understand to be productive with Rust.](https://medium.com/@ericdreichert/what-one-must-understand-to-be-productive-with-rust-e9e472116728#.j8s8mfyl3)
 * [Traits and Generics](http://www.rustforrubyists.com/book/chapter-10.html) for rubyist
 * [Error Handling in Rust](http://blog.burntsushi.net/rust-error-handling/)
+
 * [Rust traits for developer friendly libraries](http://benashford.github.io/blog/2015/05/24/rust-traits-for-developer-friendly-libraries/)
 * [Virtual Structs](http://smallcultfollowing.com/babysteps/blog/2015/05/05/where-rusts-enum-shines/)
 * [Dynamically Sized Types in Rust](https://blog.babelmonkeys.de/2014/03/18/dst.html)
