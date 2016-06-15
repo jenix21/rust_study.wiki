@@ -1,7 +1,11 @@
 * reference vs value series. - [Creating a Rust function that returns a &str or String](http://hermanradtke.com/2015/05/29/creating-a-rust-function-that-returns-string-or-str.html)
+  * 어떤 경우에 레퍼런스를 사용할까. std trait 활용 케이스
 * 가이드 라인, 패턴 - [Rust Guidelines](https://aturon.github.io/README.html)
+  * 패턴, 이디엄
 * trait reference - [rust ref](https://doc.rust-lang.org/reference.html#traits)
+  * trait 사용 패턴 외우기
 * conversion trait rfc - [rfc](https://github.com/rust-lang/rfcs/blob/master/text/0529-conversion-traits.md)
+  * Into trait 은 언제 사용하나 궁금.
 * enum [rustbyexample](http://rustbyexample.com/custom_types/enum.html)
   * enum 안에 struct 를 넣음.
 
