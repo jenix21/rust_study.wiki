@@ -19,6 +19,7 @@
 * [Error Handling in Rust](http://blog.burntsushi.net/rust-error-handling/)
 
 * [A Toy Front-End for LLVM, written in Rust: Getting started](http://blog.ulysse.io/2016/07/03/llvm-getting-started.html)
+* [Writing an OS in Rust RSS](http://os.phil-opp.com/)
 
 * [Rust traits for developer friendly libraries](http://benashford.github.io/blog/2015/05/24/rust-traits-for-developer-friendly-libraries/)
 * [Virtual Structs](http://smallcultfollowing.com/babysteps/blog/2015/05/05/where-rusts-enum-shines/)
