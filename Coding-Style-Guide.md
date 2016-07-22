@@ -6,4 +6,4 @@
 
 
 ---
-* Deref coersion 은 Deref language feature
+* Deref coersion 은 Deref 와 관련된 language feature
