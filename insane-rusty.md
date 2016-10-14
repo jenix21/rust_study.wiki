@@ -8,6 +8,7 @@
   * Into trait 은 언제 사용하나 궁금.
 * enum [rustbyexample](http://rustbyexample.com/custom_types/enum.html)
   * enum 안에 struct 를 넣음.
+* [design pattern](https://github.com/rust-unofficial/patterns)
 
 * [24 days](http://zsiciarz.github.io/24daysofrust/)
 * [Rust's Built-in Traits, the When, How & Why](https://llogiq.github.io/2015/07/30/traits.html)
