@@ -29,6 +29,8 @@ cargo build --only-libs
 
 ### Read
 
+[into_rust()](http://intorust.com/)
+
 [Learn You a Rust for Great Good!](http://pro.theta.eu.org/2016/03/12/learn-you-a-rust-for-great-good.html)
 
 [The Little Book of Rust Macros](https://danielkeep.github.io/tlborm/book/index.html) **
